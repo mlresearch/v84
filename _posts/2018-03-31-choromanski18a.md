@@ -23,6 +23,7 @@ lastpage: 9
 page: 1-9
 order: 1
 cycles: false
+bibtex_author: Choromanski, Krzysztof and Rowland, Mark and Sarlos, Tamas and Sindhwani, Vikas and Turner, Richard and Weller, Adrian
 author:
 - given: Krzysztof
   family: Choromanski

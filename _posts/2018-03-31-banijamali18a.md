@@ -26,6 +26,7 @@ lastpage: 1759
 page: 1751-1759
 order: 1751
 cycles: false
+bibtex_author: Banijamali, Ershad and Shu, Rui and Ghavamzadeh, mohammad and Bui, Hung and Ghodsi, Ali
 author:
 - given: Ershad
   family: Banijamali

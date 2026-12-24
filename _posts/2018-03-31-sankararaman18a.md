@@ -17,6 +17,7 @@ lastpage: 1770
 page: 1760-1770
 order: 1760
 cycles: false
+bibtex_author: Sankararaman, Karthik Abinav and Slivkins, Aleksandrs
 author:
 - given: Karthik Abinav
   family: Sankararaman

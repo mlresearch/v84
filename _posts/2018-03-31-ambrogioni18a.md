@@ -29,6 +29,7 @@ lastpage: 225
 page: 217-225
 order: 217
 cycles: false
+bibtex_author: Ambrogioni, Luca and Maris, Eric
 author:
 - given: Luca
   family: Ambrogioni

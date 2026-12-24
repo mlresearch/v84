@@ -22,6 +22,7 @@ lastpage: 1213
 page: 1204-1213
 order: 1204
 cycles: false
+bibtex_author: Karimireddy, Sai Praneeth Reddy and Stich, Sebastian and Jaggi, Martin
 author:
 - given: Sai Praneeth Reddy
   family: Karimireddy

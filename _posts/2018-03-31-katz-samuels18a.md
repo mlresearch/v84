@@ -20,6 +20,7 @@ lastpage: 641
 page: 632-641
 order: 632
 cycles: false
+bibtex_author: Katz-Samuels, Julian and Scott, Clayton
 author:
 - given: Julian
   family: Katz-Samuels
