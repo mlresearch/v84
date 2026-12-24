@@ -22,6 +22,7 @@ lastpage: 574
 page: 566-574
 order: 566
 cycles: false
+bibtex_author: Sokolovska, Nataliya and Chevaleyre, Yann and Zucker, Jean-Daniel
 author:
 - given: Nataliya
   family: Sokolovska

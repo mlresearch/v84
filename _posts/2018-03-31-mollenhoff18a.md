@@ -18,6 +18,7 @@ lastpage: 47
 page: 38-47
 order: 38
 cycles: false
+bibtex_author: M{\"{o}}llenhoff, Thomas and Ye, Zhenzhang and Wu, Tao and Cremers, Daniel
 author:
 - given: Thomas
   family: Möllenhoff

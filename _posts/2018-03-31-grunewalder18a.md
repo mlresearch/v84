@@ -22,6 +22,7 @@ lastpage: 1521
 page: 1513-1521
 order: 1513
 cycles: false
+bibtex_author: Grunewalder, Steffen
 author:
 - given: Steffen
   family: Grunewalder

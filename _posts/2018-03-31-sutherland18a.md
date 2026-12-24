@@ -24,6 +24,7 @@ lastpage: 660
 page: 652-660
 order: 652
 cycles: false
+bibtex_author: Sutherland, Danica J. and Strathmann, Heiko and Arbel, Michael and Gretton, Arthur
 author:
 - given: Danica J.
   family: Sutherland

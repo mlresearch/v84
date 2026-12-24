@@ -18,6 +18,7 @@ lastpage: 1780
 page: 1771-1780
 order: 1771
 cycles: false
+bibtex_author: Alvarez-Melis, David and Jaakkola, Tommi and Jegelka, Stefanie
 author:
 - given: David
   family: Alvarez-Melis

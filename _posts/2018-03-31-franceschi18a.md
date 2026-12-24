@@ -17,6 +17,7 @@ lastpage: 1288
 page: 1280-1288
 order: 1280
 cycles: false
+bibtex_author: Franceschi, Jean-Yves and Fawzi, Alhussein and Fawzi, Omar
 author:
 - given: Jean-Yves
   family: Franceschi

@@ -29,6 +29,7 @@ lastpage: 1923
 page: 1914-1923
 order: 1914
 cycles: false
+bibtex_author: Shvartsman, Michael and Sundaram, Narayanan and Aoi, Mikio and Charles, Adam and Willke, Theodore and Cohen, Jonathan
 author:
 - given: Michael
   family: Shvartsman

@@ -27,6 +27,7 @@ lastpage: 1386
 page: 1376-1386
 order: 1376
 cycles: false
+bibtex_author: Koanantakool, Penporn and Ali, Alnur and Azad, Ariful and Buluc, Aydin and Morozov, Dmitriy and Oliker, Leonid and Yelick, Katherine and Oh, Sang-Yun
 author:
 - given: Penporn
   family: Koanantakool

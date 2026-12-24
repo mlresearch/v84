@@ -24,6 +24,7 @@ lastpage: 725
 page: 716-725
 order: 716
 cycles: false
+bibtex_author: Derezinski, Michal and Warmuth, Manfred
 author:
 - given: Michal
   family: Derezinski

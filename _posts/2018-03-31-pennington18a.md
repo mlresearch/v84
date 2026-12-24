@@ -20,6 +20,7 @@ lastpage: 1932
 page: 1924-1932
 order: 1924
 cycles: false
+bibtex_author: Pennington, Jeffrey and Schoenholz, Samuel and Ganguli, Surya
 author:
 - given: Jeffrey
   family: Pennington

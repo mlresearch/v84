@@ -23,6 +23,7 @@ lastpage: 1126
 page: 1117-1126
 order: 1117
 cycles: false
+bibtex_author: Karasuyama, Masayuki and Mamitsuka, Hiroshi
 author:
 - given: Masayuki
   family: Karasuyama

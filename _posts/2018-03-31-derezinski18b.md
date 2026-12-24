@@ -20,6 +20,7 @@ lastpage: 744
 page: 736-744
 order: 736
 cycles: false
+bibtex_author: Derezinski, Michal and Mahajan, Dhruv and Keerthi, S. Sathiya and Vishwanathan, S. V. N. and Weimer, Markus
 author:
 - given: Michal
   family: Derezinski

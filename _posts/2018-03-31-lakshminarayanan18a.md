@@ -24,6 +24,7 @@ lastpage: 1355
 page: 1347-1355
 order: 1347
 cycles: false
+bibtex_author: Lakshminarayanan, Chandrashekar and Szepesvari, Csaba
 author:
 - given: Chandrashekar
   family: Lakshminarayanan
